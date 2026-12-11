@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: run check
         run: |
-          output=$(curl -s --location --fail https://dataweb2.isis.rl.ac.uk/projectboardchecks)
+          output=$(curl -s --location --fail https://dataweb.isis.rl.ac.uk/boardautomation/projectboardchecks)
           echo $output | jq -r '.details[]'
           echo $output | jq -er 'isempty(.details[] | select(startswith("ERROR")))'
         shell: bash
