@@ -35,6 +35,7 @@ See [here](https://github.com/ISISComputingGroup/IBEX/wiki#instrument-informatio
 | [IBEX#9038](https://github.com/ISISComputingGroup/IBEX/issues/9038) | Patch | Galil | Patches for 4-axis Galil 4000 model |
 | [IBEX#8988](https://github.com/ISISComputingGroup/IBEX/issues/8988) | Quantum Northwest | Add temperature graphs on OPI |
 | [IBEX#9046](https://github.com/ISISComputingGroup/IBEX/issues/9046) | PRE4500 | Make generic |
+| [IBEX#8793](https://github.com/ISISComputingGroup/IBEX/issues/8793) | GALIL | Improve power loss detection logic and configurabilioty |
 
 
 ### Reflectometry IOC
