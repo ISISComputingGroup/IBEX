@@ -4,6 +4,7 @@ See [here](https://github.com/ISISComputingGroup/IBEX/wiki#instrument-informatio
 
 | Ticket | Type | Description |
 | ------ | ---- | ----------- |
+| [IBEX#8793](https://github.com/ISISComputingGroup/IBEX/issues/8793) | GALIL | Improve power loss detection logic and configurability via GUI |
 
 # Instrument Specific Changes
 
